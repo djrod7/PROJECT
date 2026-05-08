@@ -1,0 +1,3 @@
+# The generate_report function takes list of students from csv and makes a summeary dictionary that rest of it depnds on.
+# Had some NameErrors and misclicks 
+# requirements.txt file is empty. Uses Pythons built in csv
